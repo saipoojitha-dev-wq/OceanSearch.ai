@@ -1,0 +1,11 @@
+path: C:/Users/DELL/Desktop/OceanSearch.ai/datasets/processed/yolo
+
+train: images/train
+val: images/val
+test: images/test
+
+nc: 2
+
+names:
+  0: Deepsea Sole
+  1: Sea Urchin

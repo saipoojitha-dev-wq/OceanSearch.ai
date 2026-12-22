@@ -1,0 +1,61 @@
+# Python virtual environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+frontend/.env
+frontend/.env.local
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+build/
+*.tsbuildinfo
+
+# Datasets, archives, and model weights
+datasets/
+*.zip
+oceansearch_dataset.zip
+models/*.pt
+models/*.onnx
+models/.cache/
+*.pt
+*.pth
+
+# Local storage, uploaded media, generated outputs, and SQLite databases
+storage/uploads/*
+!storage/uploads/.gitkeep
+storage/annotated/*
+!storage/annotated/.gitkeep
+storage/snapshots/*
+!storage/snapshots/.gitkeep
+storage/reports/*
+!storage/reports/.gitkeep
+storage/cache/*
+!storage/cache/.gitkeep
+storage/tmp/*
+!storage/tmp/.gitkeep
+storage/.ultralytics/
+*.db
+*.db-journal
+*.db-wal
+*.sqlite
+*.sqlite3
+outputs/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
